@@ -2,7 +2,11 @@
 
 **Inteligência que conecta conhecimento.** Assistente local para suporte e treinamento que responde com base em documentos.
 
+> **Status: em desenvolvimento.** Assistente local, ainda sem publicação pública.
+>
 > Este repositório é uma **vitrine**: tem a descrição e as imagens do projeto. O código é privado.
+>
+> **Privacidade:** roda localmente (Ollama) e responde com base nos documentos importados; contas e permissões são locais. Sem cookies de rastreamento nesta vitrine.
 > As imagens usam conta e documentos fictícios.
 
 ## O problema
